@@ -1,4 +1,4 @@
-﻿# ComicHub — Scroll-Driven Landing Page
+# ComicHub — Scroll-Driven Landing Page
 
 > **Personal portfolio project.** ComicHub is a fictional comic/manga reading platform concept built as a frontend case study. There is no real product, company, or service behind it — this project exists to explore cinematic scroll-driven UI patterns and interactive animation work.
 
@@ -120,11 +120,14 @@ Using `rect.top` (negative as you scroll down) divided by `container.offsetHeigh
 
 ## Screenshots / Demo
 
-> *Add screenshots or a Loom/video demo link here.*
+**Hero — Scroll-Driven Canvas Animation**
+![Hero section with cinematic comic artwork and scroll-driven frame animation](src/assets/screenshots/hero.png)
 
-| Hero — Scroll Animation | Reader Experience Section | How It Works — Horizontal |
-|---|---|---|
-| *(screenshot)* | *(screenshot)* | *(screenshot)* |
+**Reader Experience — Device Mockup + Feature Cards**
+![Built for Readers section with interactive reader mockup](src/assets/screenshots/reader.png)
+
+**How It Works — Horizontal Scroll Journey**
+![The ComicHub Journey section with step cards](src/assets/screenshots/journey.png)
 
 ---
 
