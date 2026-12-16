@@ -12,7 +12,7 @@ const frameUrls: string[] = Object.entries(frameModules)
     const numB = parseInt(pathB.match(/frame_(\d+)\.jpg/)?.[1] || '0', 10);
     return numA - numB;
   })
-  .map(([_, mod]) => mod.default);
+  .map(([, mod]) => mod.default);
 
 interface ScrollCanvasProps {
   containerRef: React.RefObject<HTMLElement | null>;
