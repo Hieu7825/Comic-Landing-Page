@@ -144,9 +144,14 @@ npm run dev
 
 # Production build
 npm run build
+
+# Tests (Vitest + Testing Library)
+npm test
 ```
 
-> **Note on frame assets:** The 126-frame JPEG sequence (`src/assets/frames/`) is required for the hero animation. If frames are missing, the canvas will render blank. Frame files are not included in this repository due to size — generate or substitute your own `frame_001.jpg` through `frame_126.jpg`.
+GitHub Actions runs lint, tests and the production build on every push and pull request.
+
+> **Note on frame assets:** The hero animation uses the 126-frame JPEG sequence in `src/assets/frames/` (`frame_001.jpg` to `frame_126.jpg`). If you replace them, keep the same names, or the canvas will render blank.
 
 ---
 
