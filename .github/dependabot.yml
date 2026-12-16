@@ -1,9 +1,11 @@
 version: 2
+# Only security updates (enabled in repo settings); no routine version-bump PRs.
 updates:
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
       interval: "monthly"
+    open-pull-requests-limit: 0
     groups:
       all-deps:
         patterns: ["*"]
