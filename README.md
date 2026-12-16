@@ -12,6 +12,8 @@ The theme was chosen deliberately: comic platforms have rich, expressive visual 
 
 **Tech stack:** React 19 · Vite 8 · TypeScript 6 · Tailwind CSS v4 · Framer Motion 13
 
+**Live demo:** https://comic-landing-page-livid.vercel.app
+
 ---
 
 ## Design Thinking Process
@@ -149,3 +151,7 @@ npm run build
 ---
 
 *Built as a personal frontend case study. No affiliation with any real comic or manga platform.*
+
+## License
+
+MIT
